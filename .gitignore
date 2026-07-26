@@ -1,0 +1,19 @@
+# Python / Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Model Files (Optional: keep or un-ignore if you want to upload .pkl files)
+# *.pkl
+
+# Datasets
+*.csv
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Jupyter / Colab
+.ipynb_checkpoints/
