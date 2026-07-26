@@ -33,5 +33,5 @@ The tabular pipeline processes the `healthcare-dataset-stroke-data.csv` dataset 
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/your-username/brain-stroke-prediction.git](https://github.com/your-username/brain-stroke-prediction.git)
+git clone [https://github.com/Viswanath129/brain-stroke-prediction.git](https://github.com/Viswanath129/brain-stroke-prediction.git)
 cd brain-stroke-prediction
